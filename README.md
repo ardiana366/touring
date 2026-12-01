@@ -1,28 +1,22 @@
-# Touring Yamaha XSR 155: Bandung – Jogja (4H/3M)
+# Daftar Touring (GitHub Pages)
 
-Halaman web mobile-first statis (tanpa database) untuk menampilkan **Rundown Perjalanan**, **RAB Touring**, dan **Checklist Persiapan**, siap di-hosting langsung di **GitHub Pages** (`github.io`).
+Portal mobile-first statis (tanpa database) untuk menampilkan daftar perjalanan touring beserta **Rundown**, **RAB**, dan **Checklist Persiapan**.
 
-## Cara Edit Data (Tanpa Database)
+## Struktur Folder
 
-Seluruh data tersimpan di **1 file saja**: [`data/data.js`](data/data.js).
-Buka file tersebut (bisa langsung edit dari GitHub web dengan klik ikon pensil) dan cari bagian bertanda `[EDIT]`:
+- `index.html` — **Menu Utama** (pilihan daftar perjalanan touring).
+- `bandung-jogja/` — Subdirektori perjalanan **Touring Bandung – Jogja (4H/3M)**:
+  - `bandung-jogja/data/data.js` — Satu-satunya file data yang perlu diedit untuk trip ini.
+  - `bandung-jogja/assets/` — CSS & logika kalkulasi otomatis.
 
-- **`[EDIT 1]` Info Trip & Profil Rider**: judul, nama rider, tanggal mulai (`startDate`), dan ringkasan rute.
-- **`[EDIT 2]` Parameter Simulasi Biaya & BBM**: jumlah rider/motor, kapasitas kamar, konsumsi BBM (km/L), harga BBM, dan persentase dana darurat.
-- **`[EDIT 3]` Rundown Perjalanan per Hari**: jam, durasi, aktivitas, lokasi, link Google Maps, kategori, jarak (km), dan catatan riding.
-- **`[EDIT 4]` Rencana Anggaran Biaya (RAB)**: item pengeluaran grup B–F (grup A BBM otomatis dihitung dari total jarak rundown).
-- **`[EDIT 5]` Checklist Persiapan**: item perlengkapan & kondisi motor.
+## Cara Menambah Trip Baru
 
-> Semua total jarak, liter BBM, subtotal, dana darurat, biaya per rider, dan total rombongan **dihitung otomatis** oleh aplikasi.
+1. Duplikasi folder `bandung-jogja/` menjadi nama rute baru (misal: `bandung-pangandaran/`).
+2. Edit `bandung-pangandaran/data/data.js` sesuai jadwal & biaya baru.
+3. Buka `index.html` di folder utama, cari bagian `// [EDIT] DAFTAR MENU TOURING`, lalu tambahkan entri baru ke array `TOURING_MENU`.
 
-## Cara Deploy ke GitHub Pages (`github.io`)
+## GitHub Pages
 
-1. Buat repository baru di GitHub (misalnya `touring-jogja`).
-2. Upload semua file (`index.html`, folder `assets/`, folder `data/`, dan `README.md`) ke branch `main`.
-3. Buka **Settings → Pages → Build and deployment**.
-4. Pilih **Deploy from a branch**, pilih branch **`main`** dan folder **`/ (root)`**, lalu klik **Save**.
-5. Tunggu 1–2 menit, halaman siap diakses di `https://<username>.github.io/touring-jogja/`.
-
-## Preview Lokal
-
-Buka di browser melalui XAMPP: `http://localhost/touring/` (atau klik ganda `index.html` langsung di browser).
+Aktifkan GitHub Pages di **Settings → Pages → Deploy from a branch (`main` / `/ (root)`)**:
+- Menu Utama: `https://ardiana366.github.io/touring/`
+- Bandung – Jogja: `https://ardiana366.github.io/touring/bandung-jogja/`

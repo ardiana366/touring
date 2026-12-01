@@ -3,19 +3,323 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#25324B">
-  <title>Touring Yamaha XSR 155 • Bandung – Jogja (4H/3M)</title>
+  <meta name="theme-color" content="#EEF0F4">
+  <title>Daftar Touring • Rider XSR</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    :root {
+      --bg-light: #EEF0F4;
+      --card-navy: #2B3A55;
+      --card-maroon: #9A5B5B;
+      --card-orange: #FF7B47;
+      --card-peach: #FFA06A;
+      --accent-orange: #FF8A50;
+      --text-dark: #1E283D;
+      --text-muted: #7C869B;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #DCE0E8;
+      color: var(--text-dark);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 480px;
+      height: 100dvh;
+      margin: 0 auto;
+      background: var(--bg-light);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    @media (min-width: 520px) {
+      body {
+        padding: 18px 0;
+        background: #1A2233;
+      }
+      .app-shell {
+        height: calc(100dvh - 36px);
+        border-radius: 34px;
+        box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    .hero-fixed {
+      flex-shrink: 0;
+      padding: calc(18px + env(safe-area-inset-top)) 18px 12px;
+    }
+
+    .scroll-body {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 4px 18px calc(28px + env(safe-area-inset-bottom));
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .profile-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .avatar-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2B3A55 0%, #FF8A50 100%);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 14px;
+      box-shadow: 0 4px 12px rgba(43, 58, 85, 0.18);
+    }
+
+    .greeting-small {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .greeting-name {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .pill-badge {
+      background: var(--white);
+      color: var(--text-dark);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(24, 34, 56, 0.06);
+    }
+
+    .hero-title {
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.16;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .hero-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .menu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .trip-card {
+      display: block;
+      border-radius: 24px;
+      padding: 18px;
+      color: var(--white);
+      box-shadow: 0 10px 24px rgba(30, 40, 61, 0.14);
+      transition: transform 0.12s ease;
+    }
+
+    .trip-card:active {
+      transform: scale(0.985);
+    }
+
+    .trip-card.tone-0 { background: var(--card-navy); }
+    .trip-card.tone-1 { background: var(--card-maroon); }
+    .trip-card.tone-2 { background: var(--card-orange); }
+    .trip-card.tone-3 { background: var(--card-peach); }
+
+    .trip-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .trip-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.18);
+      display: grid;
+      place-items: center;
+      font-size: 19px;
+      flex-shrink: 0;
+    }
+
+    .trip-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .trip-title {
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .trip-sub {
+      font-size: 12.5px;
+      opacity: 0.88;
+      margin-top: 2px;
+    }
+
+    .trip-arrow {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--white);
+      color: var(--text-dark);
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .trip-tags {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .trip-tag {
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--text-dark);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .footer-credit {
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 24px;
+    }
+  </style>
 </head>
 <body>
-  <div id="app" class="app-shell"></div>
+  <div id="menu-app" class="app-shell"></div>
 
-  <!-- Data tunggal yang mudah diedit (tanpa database) -->
-  <script src="data/data.js"></script>
-  <!-- Logika aplikasi & kalkulasi otomatis -->
-  <script src="assets/app.js"></script>
+  <script>
+    // =========================================================================
+    // [EDIT] DAFTAR MENU TOURING
+    // Untuk menambah perjalanan baru:
+    //   1. Buat folder baru (misal: "bandung-pangandaran/") berisi salinan
+    //      folder "bandung-jogja/" lalu edit file "data/data.js" di dalamnya.
+    //   2. Tambahkan 1 blok objek baru di dalam array TOURING_MENU di bawah ini.
+    // =========================================================================
+    var PROFIL = {
+      nama: "Rider XSR",
+      subjudul: "Daftar Rencana Touring"
+    };
+
+    var TOURING_MENU = [
+      {
+        judul: "Bandung – Jogja (4H/3M)",
+        rute: "Wonosobo • Sleman • Gunung Kidul • Daendels",
+        href: "bandung-jogja/index.html",
+        ikon: "🏍️",
+        tags: ["4 Hari / 3 Malam", "Yamaha XSR 155", "1.082 km"]
+      }
+      // Contoh jika ingin menambah trip baru:
+      // ,{
+      //   judul: "Bandung – Pangandaran (2H/1M)",
+      //   rute: "Garut • Pameungpeuk • Cimerak • Pangandaran",
+      //   href: "bandung-pangandaran/index.html",
+      //   ikon: "🌊",
+      //   tags: ["2 Hari / 1 Malam", "Yamaha XSR 155", "± 420 km"]
+      // }
+    ];
+
+    (function () {
+      function esc(s) {
+        return String(s == null ? '' : s)
+          .replace(/&/g, '&amp;').replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
+      var initials = String(PROFIL.nama || 'RX').trim().split(/\s+/).slice(0, 2)
+        .map(function (w) { return w[0] || ''; }).join('').toUpperCase();
+
+      var cards = TOURING_MENU.map(function (item, idx) {
+        var tagsHtml = (item.tags || []).map(function (t) {
+          return '<span class="trip-tag">' + esc(t) + '</span>';
+        }).join('');
+        return (
+          '<a class="trip-card tone-' + (idx % 4) + '" href="' + esc(item.href) + '">' +
+            '<div class="trip-top">' +
+              '<div class="trip-icon">' + esc(item.ikon || '🏍️') + '</div>' +
+              '<div class="trip-main">' +
+                '<div class="trip-title">' + esc(item.judul) + '</div>' +
+                '<div class="trip-sub">' + esc(item.rute) + '</div>' +
+              '</div>' +
+              '<div class="trip-arrow">›</div>' +
+            '</div>' +
+            (tagsHtml ? '<div class="trip-tags">' + tagsHtml + '</div>' : '') +
+          '</a>'
+        );
+      }).join('');
+
+      document.getElementById('menu-app').innerHTML =
+        '<div class="hero-fixed">' +
+          '<header class="topbar">' +
+            '<div class="profile-chip">' +
+              '<div class="avatar-circle">' + esc(initials) + '</div>' +
+              '<div>' +
+                '<div class="greeting-small">Halo! • ' + esc(PROFIL.subjudul) + '</div>' +
+                '<div class="greeting-name">' + esc(PROFIL.nama) + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<span class="pill-badge">' + TOURING_MENU.length + ' Trip</span>' +
+          '</header>' +
+          '<h1 class="hero-title">Pilih trip<br>touring kamu</h1>' +
+          '<p class="hero-sub">Tap salah satu rute untuk membuka Rundown, RAB &amp; Checklist.</p>' +
+        '</div>' +
+        '<div class="scroll-body">' +
+          '<div class="menu-list">' + cards + '</div>' +
+          '<footer class="footer-credit">Edit daftar menu di <code>index.html</code> (bagian <code>TOURING_MENU</code>)</footer>' +
+        '</div>';
+    })();
+  </script>
 </body>
 </html>
