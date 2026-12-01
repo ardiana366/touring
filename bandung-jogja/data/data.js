@@ -163,16 +163,38 @@ window.TOURING_DATA = {
         },
         {
           "waktu": "17:00 - 19:00",
-          "durasi": "Malam 1",
+          "durasi": "Rest (2 jam)",
           "aktivitas": "Check-in Penginapan & Istirahat",
           "lokasi": "Penginapan Omah Gito Gati (Jl. Gito Gati, Sleman)",
           "maps": "https://maps.app.goo.gl/cLusRZywhdLPZHNDA",
           "foto": "https://maps.google.com/maps/api/staticmap?center=-7.7193125%2C110.3676072&zoom=17&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=GK0NGPWsei3Y8DeU-Ls6jsUAiXw",
           "koordinat": "-7.7193125, 110.3676072",
-          "kategori": "Menginap",
+          "kategori": "Istirahat",
           "jarak": 0,
           "catatan": "Mandi dan Istirahat`."
-        }
+        },
+        {
+          "waktu": "19:00 - 21:00",
+          "durasi": "Makan Malam",
+          "aktivitas": "Makan malam dan Ngopi",
+          "lokasi": "Awan Mbengi",
+          "maps": "https://maps.app.goo.gl/g5oAwHwWMWerdxFg8",
+          "kategori": "Makan Malam",
+          "jarak": 4,
+          "catatan": "Makan malam dan Ngopi."
+        },
+        {
+          "waktu": "21:00",
+          "durasi": "Malam 1",
+          "aktivitas": "Istirahat",
+          "lokasi": "Penginapan Omah Gito Gati (Jl. Gito Gati, Sleman)",
+          "maps": "https://maps.app.goo.gl/cLusRZywhdLPZHNDA",
+          "foto": "https://maps.google.com/maps/api/staticmap?center=-7.7193125%2C110.3676072&zoom=17&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=GK0NGPWsei3Y8DeU-Ls6jsUAiXw",
+          "koordinat": "-7.7193125, 110.3676072",
+          "kategori": "Menginap",
+          "jarak": 4,
+          "catatan": "Tidur dan Istirahat`."
+        },
       ]
     },
     {
@@ -182,7 +204,7 @@ window.TOURING_DATA = {
       "kegiatan": [
         {
           "waktu": "06:00 - 08:00",
-          "durasi": "Sarapan Pagi",
+          "durasi": "2 jam",
           "aktivitas": "Sarapan Klasik & Kopi Pagi Sleman",
           "lokasi": "Waroeng Kopi Klotok",
           "maps": "https://maps.app.goo.gl/cPu2C5g41X8ypJ3k9",
@@ -194,7 +216,7 @@ window.TOURING_DATA = {
         },
         {
           "waktu": "08:00 - 10:00",
-          "durasi": "Explore Alam",
+          "durasi": "2 jam",
           "aktivitas": "Riding Lereng Merapi & Foto Motor",
           "lokasi": "Bukit Klangon",
           "maps": "https://maps.app.goo.gl/BkkQ9Mobsa3cigkm8",
@@ -205,43 +227,65 @@ window.TOURING_DATA = {
           "catatan": "Spot foto motor dengan latar gagah Gunung Merapi kalo langit cerah."
         },
         {
-          "waktu": "12:00 - 13:30",
-          "durasi": "Ishoma (1,5 jam)",
-          "aktivitas": "Ishoma, Makan Siang & Ngopi Santai",
-          "lokasi": "Area Kaliurang / Kopi Merapi, Sleman",
-          "maps": "",
-          "kategori": "Istirahat/Makan",
-          "jarak": 10,
+          "waktu": "10:00 - 12:30",
+          "durasi": "2,5 jam",
+          "aktivitas": "Ngadem di kaki gunung Merapi",
+          "lokasi": "Tankaman Natural Park",
+          "maps": "https://maps.app.goo.gl/4apuCceoML7SxuqH7",
+          "kategori": "Explore",
+          "jarak": 15,
           "catatan": "Suasana adem pegunungan; cocok untuk istirahat siang tanpa terburu-buru."
         },
         {
-          "waktu": "13:30 - 15:00",
-          "durasi": "Santai / Free",
-          "aktivitas": "Istirahat Sejenak / Opsional Museum Ullen Sentalu",
-          "lokasi": "Kawasan Kaliurang, Sleman",
-          "maps": "",
-          "kategori": "Explore",
-          "jarak": 10,
-          "catatan": "Opsional keliling kawasan sejuk Kaliurang atau kembali sebentar ke penginapan."
+          "waktu": "12:30 - 14:00",
+          "durasi": "1,5 jam",
+          "aktivitas": "Makan Gudeg",
+          "lokasi": "Gudeg Yu Jum",
+          "maps": "https://maps.app.goo.gl/5NFgEfWvHmW8t5Rd8",
+          "kategori": "Kuliner",
+          "jarak": 21,
+          "catatan": "Makan Gudeg legendaris Jogja"
         },
         {
-          "waktu": "15:00 - 18:00",
-          "durasi": "Explore Sunset",
-          "aktivitas": "Riding & Sunset Tebing Breksi - Candi Ijo",
-          "lokasi": "Sambirejo, Prambanan, Sleman",
-          "maps": "",
+          "waktu": "16:00 - 16:30",
+          "durasi": "30 menit",
+          "aktivitas": "Foto Depan Tugu Jogja",
+          "lokasi": "Tugu Jogja",
+          "maps": "https://maps.app.goo.gl/S8WDrS9eq1NKbekAA",
           "kategori": "Explore",
-          "jarak": 35,
-          "catatan": "Tanjakan menuju Candi Ijo cukup curam, mainkan torsi bawah XSR 155; view sunset & kota Jogja dari atas."
+          "jarak": 4,
+          "catatan": "Foto motor depan tugu jogja"
         },
         {
-          "waktu": "18:00 - 21:00",
+          "waktu": "16:30 - 18:00",
+          "durasi": "1,5 jam",
+          "aktivitas": "Ngopi dan Nongkrong di Angkringan",
+          "lokasi": "Angkringan Kopi Jos",
+          "maps": "https://maps.app.goo.gl/xPc6G4RPrFjsRFpT8",
+          "kategori": "Explore",
+          "jarak": 1,
+          "catatan": "Nongkrong di Angkringan dan Ngopi Jos"
+        },
+        {
+          "waktu": "18:00 - 20:00",
+          "durasi": "2 jam",
+          "aktivitas": "Jalan-jalan dan nyari oleh-oleh",
+          "lokasi": "Malioboro",
+          "maps": "https://maps.app.goo.gl/V65CTFcpfieAgeS96",
+          "kategori": "Explore",
+          "jarak": 1,
+          "catatan": "Mencari oleh-oleh khas Jogja"
+        },
+        {
+          "waktu": "20:00",
           "durasi": "Malam 2",
-          "aktivitas": "Kuliner Malam Sleman & Istirahat",
-          "lokasi": "Kuliner Sleman (Sate Ratu / Bakmi Jawa) -> Penginapan Sleman",
-          "maps": "",
+          "aktivitas": "Istirahat",
+          "lokasi": "Penginapan Omah Gito Gati (Jl. Gito Gati, Sleman)",
+          "maps": "https://maps.app.goo.gl/cLusRZywhdLPZHNDA",
+          "foto": "https://maps.google.com/maps/api/staticmap?center=-7.7193125%2C110.3676072&zoom=17&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=GK0NGPWsei3Y8DeU-Ls6jsUAiXw",
+          "koordinat": "-7.7193125, 110.3676072",
           "kategori": "Menginap",
-          "jarak": 20,
+          "jarak": 13,
           "catatan": "Menginap malam kedua di penginapan yang sama (tanpa repot packing ulang)."
         }
       ]
@@ -252,44 +296,44 @@ window.TOURING_DATA = {
       "fase": "Explore Gunung Kidul",
       "kegiatan": [
         {
-          "waktu": "07:30 - 08:30",
-          "durasi": "1 jam",
-          "aktivitas": "Sarapan, Packing & Check-out Sleman",
-          "lokasi": "Penginapan Sleman",
-          "maps": "",
-          "kategori": "Istirahat/Makan",
-          "jarak": 0,
-          "catatan": "Lumasi rantai dengan chain lube & isi BBM penuh sebelum start ke Gunung Kidul."
+          "waktu": "06:00 - 07:30",
+          "durasi": "1,5 jam",
+          "aktivitas": "Sarapan",
+          "lokasi": "Pasar Ngasem",
+          "maps": "https://maps.app.goo.gl/R5ZRscBF7gEjVBJ17",
+          "kategori": "Explore",
+          "jarak": 12,
+          "catatan": "Sarapan dengan menu tradisional khas Jogja"
         },
         {
-          "waktu": "08:30 - 10:30",
-          "durasi": "Etape 1 (2 jam)",
-          "aktivitas": "Riding Sleman -> Patuk -> Wonosari -> Pesisir GK",
-          "lokasi": "Sleman - Piyungan - Bukit Bintang Patuk - Wonosari - Pantai Drini",
-          "maps": "",
+          "waktu": "07:30 - 10:00",
+          "durasi": "Etape 1 (2,5 jam)",
+          "aktivitas": "Riding Gunung Kidul to On The Rock",
+          "lokasi": "On The Rock (Bukit Paralayang Watugupit)",
+          "maps": "https://maps.app.goo.gl/B9vid6ZVfdwp7B6XA",
           "kategori": "Riding",
-          "jarak": 75,
-          "catatan": "Waspada tikungan menanjak Patuk; nikmati udara pagi perbukitan karst Gunung Kidul."
+          "jarak": 103,
+          "catatan": "Nikmati udara pagi perbukitan karst Gunung Kidul."
         },
         {
-          "waktu": "10:30 - 12:30",
-          "durasi": "Explore Bukit",
-          "aktivitas": "Explore Bukit Kosakora / Bukit Pengilon & Pantai Drini",
-          "lokasi": "Pesisir Selatan Gunung Kidul (Drini - Kukup - Baron)",
+          "waktu": "10:00 - 12:00",
+          "durasi": "2 jam",
+          "aktivitas": "Foto foto di On The Rock",
+          "lokasi": "On The Rock",
           "maps": "",
           "kategori": "Explore",
-          "jarak": 20,
-          "catatan": "Spot bukit hijau dengan panorama laut lepas dan pulau karang khas Gunung Kidul."
+          "jarak": 0,
+          "catatan": "Spot foto menarik"
         },
         {
-          "waktu": "12:30 - 13:30",
-          "durasi": "Ishoma (1 jam)",
-          "aktivitas": "Ishoma & Makan Siang Seafood",
-          "lokasi": "Kawasan Pantai Drini / Baron, Gunung Kidul",
+          "waktu": "12:00 - 13:00",
+          "durasi": "Riding (1 jam)",
+          "aktivitas": "Riding ke Bukit Shoka",
+          "lokasi": "Bukit Shoka, Gunung Kidul",
           "maps": "",
-          "kategori": "Istirahat/Makan",
-          "jarak": 0,
-          "catatan": "Istirahat di gazebo pinggir pantai sambil menikmati kuliner laut segar."
+          "kategori": "Explore",
+          "jarak": 40,
+          "catatan": "Ngadem di Bukit dengan view Pantai"
         },
         {
           "waktu": "13:30 - 15:30",
@@ -468,7 +512,7 @@ window.TOURING_DATA = {
           "uraian": "Ngopi, Air Mineral, Isotonik & Camilan Rest Stop (per 2 jam)",
           "volume": 4,
           "satuan": "Hari",
-          "harga": 25000,
+          "harga": 35000,
           "skema": "Per Rider",
           "status": "Bayar di Lokasi",
           "keterangan": "Rehidrasi rutin di setiap rest stop antar etape"
