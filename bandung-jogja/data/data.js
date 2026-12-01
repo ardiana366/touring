@@ -653,6 +653,12 @@ window.TOURING_DATA = {
       "catatan": "Antisipasi pribadi"
     },
     {
+      "kategori": "Tools & Darurat",
+      "item": "Sunscreen",
+      "prioritas": "Wajib",
+      "catatan": "Menghindari kulit terbakar sinar UV"
+    },
+    {
       "kategori": "Navigasi & Dokumentasi",
       "item": "Phone Holder + Powerbank",
       "prioritas": "Disarankan",
