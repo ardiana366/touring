@@ -7,7 +7,7 @@
 (function (root) {
   'use strict';
 
-  var STORAGE_CHECKLIST = 'xsr155_touring_checklist_v1';
+  var STORAGE_CHECKLIST = 'xsr155_touring_checklist_v2';
 
   /**
    * Hitung seluruh jarak harian, estimasi liter BBM, subtotal kategori,
