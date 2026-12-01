@@ -40,7 +40,7 @@ window.TOURING_DATA = {
     "jumlahRider": 2,
     "kapasitasKamar": 2,
     "konsumsiBBM": 48,
-    "hargaBBM": 13000,
+    "hargaBBM": 15950,
     "danaDarurat": 0.1
   },
 
@@ -119,7 +119,7 @@ window.TOURING_DATA = {
         },
         {
           "waktu": "11:20 - 12:00",
-          "durasi": "Rest (40 mnt)",
+          "durasi": "Istirahat 3 (40 mnt)",
           "aktivitas": "Istirahat, Ngopi, isi Bensin",
           "lokasi": "Kopi Kardidjan",
           "maps": "https://maps.app.goo.gl/yCA6RbwjDc3DiULQ8",
@@ -141,8 +141,8 @@ window.TOURING_DATA = {
         },
         {
           "waktu": "14:20 - 15:00",
-          "durasi": "Rest (40 mnt)",
-          "aktivitas": "Istirahat 3 makan Mie Ongklok",
+          "durasi": "Istirahat 4 (40 mnt)",
+          "aktivitas": "Istirahat 4 makan Mie Ongklok",
           "lokasi": "Mie Ongklok Mendolo",
           "maps": "https://maps.app.goo.gl/wmtic5BdDntQR2J56",
           "foto": "https://maps.google.com/maps/api/staticmap?center=-7.3660746%2C109.9206487&zoom=17&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=0vXb8qEl4BUprm9Esu3p0vCgIH0",
@@ -163,7 +163,7 @@ window.TOURING_DATA = {
         },
         {
           "waktu": "17:00 - 19:00",
-          "durasi": "Rest (2 jam)",
+          "durasi": "Istirahat 5 (2 jam)",
           "aktivitas": "Check-in Penginapan & Istirahat",
           "lokasi": "Penginapan Omah Gito Gati (Jl. Gito Gati, Sleman)",
           "maps": "https://maps.app.goo.gl/cLusRZywhdLPZHNDA",
@@ -192,7 +192,7 @@ window.TOURING_DATA = {
           "foto": "https://maps.google.com/maps/api/staticmap?center=-7.7193125%2C110.3676072&zoom=17&size=900x900&language=en&sensor=false&key=AIzaSyBoYjeRtfVI0Jd8Q_9mnflo9i4sOYpShB0&signature=GK0NGPWsei3Y8DeU-Ls6jsUAiXw",
           "koordinat": "-7.7193125, 110.3676072",
           "kategori": "Menginap",
-          "jarak": 4,
+          "jarak": 0,
           "catatan": "Tidur dan Istirahat`."
         },
       ]
@@ -244,6 +244,16 @@ window.TOURING_DATA = {
           "maps": "https://maps.app.goo.gl/5NFgEfWvHmW8t5Rd8",
           "kategori": "Kuliner",
           "jarak": 21,
+          "catatan": "Makan Gudeg legendaris Jogja"
+        },
+        {
+          "waktu": "14:00 - 16:00",
+          "durasi": "10 menit",
+          "aktivitas": "Ngopi di pinggir jalan",
+          "lokasi": "Warkop Koeta Gajah",
+          "maps": "https://maps.app.goo.gl/H4jfPhbmEyAC5xAS8",
+          "kategori": "Kuliner",
+          "jarak": 2,
           "catatan": "Makan Gudeg legendaris Jogja"
         },
         {
@@ -413,92 +423,122 @@ window.TOURING_DATA = {
       "fase": "Pulang (Daendels)",
       "kegiatan": [
         {
-          "waktu": "06:00 - 06:30",
-          "durasi": "30 mnt",
-          "aktivitas": "Sarapan Ringan, Cek Motor & Check-out",
-          "lokasi": "Penginapan Gunung Kidul Barat",
-          "maps": "",
-          "kategori": "Istirahat/Makan",
-          "jarak": 0,
-          "catatan": "Start pagi agar tiba di Bandung sore hari sebelum gelap/hujan."
-        },
-        {
-          "waktu": "06:30 - 08:30",
-          "durasi": "Etape 1 (2 jam)",
-          "aktivitas": "Riding via Wates -> Jalur Daendels",
-          "lokasi": "JJLS - Jembatan Kretek 2 - Wates - Daendels (Purworejo - Kebumen)",
+          "waktu": "06:20 - 07:00",
+          "durasi": "Riding (40 mnt)",
+          "aktivitas": "Check-out",
+          "lokasi": "Omah Gito Gati",
           "maps": "",
           "kategori": "Riding",
-          "jarak": 105,
-          "catatan": "Jalur Daendels lurus, mulus & sepi; waspada angin samping pesisir & persimpangan warga."
+          "jarak": 25,
+          "catatan": "Start pagi ke tempat sarapan."
         },
         {
-          "waktu": "08:30 - 09:00",
-          "durasi": "Rest (30 mnt)",
-          "aktivitas": "Istirahat 1, Ngopi & Peregangan",
-          "lokasi": "Rest Area / Warung Jalur Daendels Kebumen (Petanahan)",
-          "maps": "",
-          "kategori": "Istirahat/Makan",
+          "waktu": "07:00 - 08:00",
+          "durasi": "Sarapan (1 jam)",
+          "aktivitas": "Sarapan dan Foto-foto",
+          "lokasi": "Menoreh View",
+          "maps": "https://maps.app.goo.gl/CWUwhSSqn78zH4T68",
+          "kategori": "Sarapan",
           "jarak": 0,
-          "catatan": "Rehidrasi & cek tekanan ban setelah melibas trek lurus panjang Daendels."
+          "catatan": "Sarapan prasmanan dengan view sawah hijau."
         },
         {
-          "waktu": "09:00 - 11:00",
-          "durasi": "Etape 2 (2 jam)",
-          "aktivitas": "Riding Daendels Kebumen -> Majenang",
-          "lokasi": "Petanahan - Gombong - Sumpiuh - Wangon - Majenang",
-          "maps": "",
+          "waktu": "08:00 - 10:30",
+          "durasi": "Etape 1 (2,5 jam)",
+          "aktivitas": "Riding 1, Daendels",
+          "lokasi": "",
+          "maps": "https://maps.app.goo.gl/HnAs2r8wQ4DYsmDPA",
           "kategori": "Riding",
-          "jarak": 110,
-          "catatan": "Pertahankan ritme santai; isi BBM full saat masuk area Wangon / Majenang."
+          "jarak": 126,
+          "catatan": "Lewat terowongan YIA dan trek lurus Daendels"
+        },
+        {
+          "waktu": "10:30 - 11:00",
+          "durasi": "Istirahat 1 (30 menit)",
+          "aktivitas": "Minum Dawet Ireng",
+          "lokasi": "",
+          "maps": "https://maps.app.goo.gl/V17GTMuaZ1QdwAYf8",
+          "kategori": "Istirahat",
+          "jarak": 0,
+          "catatan": "Dawet Ireng Khas Sumpiuh"
         },
         {
           "waktu": "11:00 - 12:00",
-          "durasi": "Ishoma (1 jam)",
-          "aktivitas": "Ishoma, Makan Siang & Isi BBM",
-          "lokasi": "Kota Majenang (Cilacap)",
-          "maps": "",
-          "kategori": "Istirahat/Makan",
-          "jarak": 0,
-          "catatan": "Makan siang & istirahat penuh sebelum masuk rute berkelok Jawa Barat."
-        },
-        {
-          "waktu": "12:00 - 14:00",
-          "durasi": "Etape 3 (2 jam)",
-          "aktivitas": "Riding Majenang -> Banjar -> Tasikmalaya",
-          "lokasi": "Majenang - Banjar Patroman - Ciamis - Tasikmalaya",
+          "durasi": "Etape 2 (1 jam)",
+          "aktivitas": "Riding 2, menuju Lumbir",
+          "lokasi": "",
           "maps": "",
           "kategori": "Riding",
-          "jarak": 85,
+          "jarak": 46,
+          "catatan": "Riding sampe Lumbir"
+        },
+        {
+          "waktu": "12:00 - 13:00",
+          "durasi": "Istirahat 2 (1 jam)",
+          "aktivitas": "Makan Siang di Lumbir",
+          "lokasi": "SPBU Lumbir",
+          "maps": "https://maps.app.goo.gl/PDPaAAAy7vMaNZk48",
+          "kategori": "Istirahat/Makan",
+          "jarak": 0,
+          "catatan": "Pertahankan ritme santai; isi BBM full saat masuk area Wangon / Majenang."
+        },
+        {
+          "waktu": "13:00 - 14:30",
+          "durasi": "Etape 3 (1,5 jam)",
+          "aktivitas": "Riding ke Banjar",
+          "lokasi": "Banjar",
+          "maps": "",
+          "kategori": "Riding",
+          "jarak": 75,
+          "catatan": "Riding ke Banjar"
+        },
+        {
+          "waktu": "14:30 - 14:50",
+          "durasi": "Istirahat 3 (30 menit)",
+          "aktivitas": "Istirahat",
+          "lokasi": "Banjar",
+          "maps": "https://maps.app.goo.gl/2jw7f7RShtaxXRnQA",
+          "kategori": "Istirahat",
+          "jarak": 0,
+          "catatan": "Peregangan dan istirahat sebentar"
+        },
+        {
+          "waktu": "14:50 - 16:20",
+          "durasi": "Etape 4 (1,5 jam)",
+          "aktivitas": "Riding Banjar -> Tasikmalaya",
+          "lokasi": "Tasikmalaya",
+          "maps": "",
+          "kategori": "Riding",
+          "jarak": 67,
           "catatan": "Perhatikan kondisi aspal & lalu lintas lokal di area Ciamis - Tasikmalaya."
         },
         {
-          "waktu": "14:00 - 14:30",
-          "durasi": "Rest (30 mnt)",
-          "aktivitas": "Istirahat 2, Ngopi Sore & Cek Cuaca",
+          "waktu": "16:20 - 16:50",
+          "durasi": "Istirahat 4 (30 mnt)",
+          "aktivitas": "Istirahat 4, Ngopi Sore & Cek Cuaca",
           "lokasi": "Kota Tasikmalaya",
-          "maps": "",
-          "kategori": "Istirahat/Makan",
+          "maps": "https://maps.app.goo.gl/WrmD6Sc4GnyEtz7PA",
+          "kategori": "Istirahat",
           "jarak": 0,
           "catatan": "Siapkan jas hujan karena jalur Gentong - Malangbong - Nagreg sering hujan sore."
         },
         {
-          "waktu": "14:30 - 16:30",
-          "durasi": "Etape 4 (2 jam)",
+          "waktu": "16:50 - 18:50",
+          "durasi": "Etape 5 (2 jam)",
           "aktivitas": "Riding Final: Tasikmalaya -> Bandung",
-          "lokasi": "Tasikmalaya - Gentong - Malangbong - Limbangan - Nagreg - Bandung",
+          "lokasi": "Tasikmalaya - Malangbong - Limbangan - Nagreg - Bandung",
           "maps": "",
           "kategori": "Riding",
-          "jarak": 105,
+          "jarak": 60,
           "catatan": "Etape pamungkas! Waspada antrean kendaraan berat di tanjakan Gentong & turunan Nagreg."
         },
         {
-          "waktu": "16:30 - 17:00",
-          "durasi": "Finish",
-          "aktivitas": "Tiba di Bandung & Touring Selesai!",
+          "waktu": "18:50 - 19:50",
+          "durasi": "Istirahat 5 (1 jam)",
+          "aktivitas": "Ngopi and Farewell",
           "lokasi": "Kota Bandung",
-          "maps": "",
-          "kategori": "Briefing",
+          "maps": "https://maps.app.goo.gl/1Umts4tncMkFikvW9",
+          "kategori": "Istirahat",
           "jarak": 0,
           "catatan": "Alhamdulillah tiba di Bandung masih sore & aman. Cuci motor & cek kondisi pasca-touring."
         }
