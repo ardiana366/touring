@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -28,7 +29,8 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    html, body {
+    html,
+    body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       background: #DCE0E8;
       color: var(--text-dark);
@@ -57,6 +59,7 @@
         padding: 18px 0;
         background: #1A2233;
       }
+
       .app-shell {
         height: calc(100dvh - 36px);
         border-radius: 34px;
@@ -159,10 +162,21 @@
       transform: scale(0.985);
     }
 
-    .trip-card.tone-0 { background: var(--card-navy); }
-    .trip-card.tone-1 { background: var(--card-maroon); }
-    .trip-card.tone-2 { background: var(--card-orange); }
-    .trip-card.tone-3 { background: var(--card-peach); }
+    .trip-card.tone-0 {
+      background: var(--card-navy);
+    }
+
+    .trip-card.tone-1 {
+      background: var(--card-maroon);
+    }
+
+    .trip-card.tone-2 {
+      background: var(--card-orange);
+    }
+
+    .trip-card.tone-3 {
+      background: var(--card-peach);
+    }
 
     .trip-top {
       display: flex;
@@ -238,6 +252,7 @@
     }
   </style>
 </head>
+
 <body>
   <div id="menu-app" class="app-shell"></div>
 
@@ -287,39 +302,40 @@
         }).join('');
         return (
           '<a class="trip-card tone-' + (idx % 4) + '" href="' + esc(item.href) + '">' +
-            '<div class="trip-top">' +
-              '<div class="trip-icon">' + esc(item.ikon || '🏍️') + '</div>' +
-              '<div class="trip-main">' +
-                '<div class="trip-title">' + esc(item.judul) + '</div>' +
-                '<div class="trip-sub">' + esc(item.rute) + '</div>' +
-              '</div>' +
-              '<div class="trip-arrow">›</div>' +
-            '</div>' +
-            (tagsHtml ? '<div class="trip-tags">' + tagsHtml + '</div>' : '') +
+          '<div class="trip-top">' +
+          '<div class="trip-icon">' + esc(item.ikon || '🏍️') + '</div>' +
+          '<div class="trip-main">' +
+          '<div class="trip-title">' + esc(item.judul) + '</div>' +
+          '<div class="trip-sub">' + esc(item.rute) + '</div>' +
+          '</div>' +
+          '<div class="trip-arrow">›</div>' +
+          '</div>' +
+          (tagsHtml ? '<div class="trip-tags">' + tagsHtml + '</div>' : '') +
           '</a>'
         );
       }).join('');
 
       document.getElementById('menu-app').innerHTML =
         '<div class="hero-fixed">' +
-          '<header class="topbar">' +
-            '<div class="profile-chip">' +
-              '<div class="avatar-circle">' + esc(initials) + '</div>' +
-              '<div>' +
-                '<div class="greeting-small">Halo! • ' + esc(PROFIL.subjudul) + '</div>' +
-                '<div class="greeting-name">' + esc(PROFIL.nama) + '</div>' +
-              '</div>' +
-            '</div>' +
-            '<span class="pill-badge">' + TOURING_MENU.length + ' Trip</span>' +
-          '</header>' +
-          '<h1 class="hero-title">Pilih trip<br>touring kamu</h1>' +
-          '<p class="hero-sub">Tap salah satu rute untuk membuka Rundown, RAB &amp; Checklist.</p>' +
+        '<header class="topbar">' +
+        '<div class="profile-chip">' +
+        '<div class="avatar-circle">' + esc(initials) + '</div>' +
+        '<div>' +
+        '<div class="greeting-small">Halo! • ' + esc(PROFIL.subjudul) + '</div>' +
+        '<div class="greeting-name">' + esc(PROFIL.nama) + '</div>' +
+        '</div>' +
+        '</div>' +
+        '<span class="pill-badge">' + TOURING_MENU.length + ' Trip</span>' +
+        '</header>' +
+        '<h1 class="hero-title">Pilih trip<br>touring kamu</h1>' +
+        '<p class="hero-sub">Tap salah satu rute untuk membuka Rundown, RAB &amp; Checklist.</p>' +
         '</div>' +
         '<div class="scroll-body">' +
-          '<div class="menu-list">' + cards + '</div>' +
-          '<footer class="footer-credit">Edit daftar menu di <code>index.html</code> (bagian <code>TOURING_MENU</code>)</footer>' +
+        '<div class="menu-list">' + cards + '</div>' +
+        '<footer class="footer-credit"></footer>' +
         '</div>';
     })();
   </script>
 </body>
+
 </html>
