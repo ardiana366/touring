@@ -331,38 +331,78 @@ window.TOURING_DATA = {
           "aktivitas": "Riding ke Bukit Shoka",
           "lokasi": "Bukit Shoka, Gunung Kidul",
           "maps": "",
-          "kategori": "Explore",
+          "kategori": "Riding",
           "jarak": 40,
+          "catatan": "Riding ke Bukit Shoka"
+        },
+        {
+          "waktu": "13:00 - 15:00",
+          "durasi": "Istirahat (2 jam)",
+          "aktivitas": "Nikmatin pemandangan pantai dari tebing",
+          "lokasi": "Bukit Shoka, Gunung Kidul",
+          "maps": "https://maps.app.goo.gl/BMyLdF88MCUBLbhQ8",
+          "kategori": "Explore",
+          "jarak": 0,
           "catatan": "Ngadem di Bukit dengan view Pantai"
         },
         {
-          "waktu": "13:30 - 15:30",
-          "durasi": "Etape JLS (2 jam)",
-          "aktivitas": "Riding Susur JLS (Jalur Lintas Selatan) Gunung Kidul",
-          "lokasi": "JLS Baron -> Pantai Gesing -> Teras Kaca Nguluran -> Panggang",
+          "waktu": "15:00 - 15:20",
+          "durasi": "Riding (20 menit)",
+          "aktivitas": "ke Sirkuit Balap Pinggir Pantai",
+          "lokasi": "Ujung Landasan Pantai Depok",
           "maps": "",
           "kategori": "Riding",
-          "jarak": 40,
-          "catatan": "Aspal JLS/Pansela sangat mulus dengan tikungan rolling hills; hati-hati pasir halus di beberapa titik."
+          "jarak": 9,
+          "catatan": "Nonton orang-orang balapan"
         },
         {
-          "waktu": "15:30 - 18:00",
-          "durasi": "Explore Sunset",
-          "aktivitas": "Bukit View Pantai & Sunset Samudra Hindia",
-          "lokasi": "Bukit Paralayang Watugupit / Obelix Sea View, Purwosari, GK",
-          "maps": "",
+          "waktu": "15:20 - 17:40",
+          "durasi": "Explore (3 jam)",
+          "aktivitas": "nonton Balap Motor Pinggir Pantai",
+          "lokasi": "Ujung Landasan Pantai Depok",
+          "maps": "https://maps.app.goo.gl/8DEFya6SUEBtZd767",
           "kategori": "Explore",
-          "jarak": 15,
-          "catatan": "Pemandangan sunset terbaik menghadap garis Pantai Parangtritis dari atas tebing."
+          "jarak": 0,
+          "catatan": "Nonton orang-orang balapan"
         },
         {
-          "waktu": "18:00 - 21:00",
-          "durasi": "Malam 3",
-          "aktivitas": "Check-in Penginapan, Makan Malam & Istirahat",
-          "lokasi": "Penginapan Area Gunung Kidul Barat (Panggang / Dekat JJLS)",
+          "waktu": "17:40 - 18:10",
+          "durasi": "Riding (30 menit)",
+          "aktivitas": "ke Sate Klathak",
+          "lokasi": "Sate Klathak Mak Adi",
           "maps": "",
+          "kategori": "Riding",
+          "jarak": 25,
+          "catatan": "ke Sate Klathak"
+        },
+        {
+          "waktu": "18:10 - 19:10",
+          "durasi": "Makan (1 jam)",
+          "aktivitas": "ke Sate Klathak",
+          "lokasi": "Sate Klathak Mak Adi",
+          "maps": "https://maps.app.goo.gl/2EBVz5xcbNPMeJdf8",
+          "kategori": "Explore",
+          "jarak": 0,
+          "catatan": "ke Sate Klathak"
+        },
+        {
+          "waktu": "19:10 - 19:40",
+          "durasi": "Riding (30 menit)",
+          "aktivitas": "Balik ke Penginapan",
+          "lokasi": "Penginapan Gito Gati",
+          "maps": "",
+          "kategori": "Riding",
+          "jarak": 20,
+          "catatan": "ke Penginapan"
+        },
+        {
+          "waktu": "19:40",
+          "durasi": "Malam 3",
+          "aktivitas": "Istirahat",
+          "lokasi": "Penginapan Gito Gati",
+          "maps": "https://maps.app.goo.gl/oZDn9HQxNesJs9KG8",
           "kategori": "Menginap",
-          "jarak": 15,
+          "jarak": 0,
           "catatan": "Lokasi strategis agar besok pagi langsung turun ke Jembatan Kretek 2 -> Wates -> Daendels."
         }
       ]
@@ -485,10 +525,10 @@ window.TOURING_DATA = {
           "uraian": "Penginapan: Omah Gito Gati",
           "volume": 3,
           "satuan": "Malam",
-          "harga": 180000,
+          "harga": 545800,
           "skema": "Share Kamar",
           "status": "Belum",
-          "keterangan": "Area Jl. Kaliurang / Palagan; parkir motor aman & non-smoking"
+          "keterangan": "Area Jl. GitoGati; parkir motor aman & non-smoking"
         }
       ]
     },
@@ -502,7 +542,7 @@ window.TOURING_DATA = {
           "uraian": "Makan Utama Harian (3x sehari x 4 hari)",
           "volume": 12,
           "satuan": "Kali",
-          "harga": 20000,
+          "harga": 30000,
           "skema": "Per Rider",
           "status": "Bayar di Lokasi",
           "keterangan": "Sarapan, makan siang, makan malam standar touring"
