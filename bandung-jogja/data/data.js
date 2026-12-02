@@ -338,19 +338,19 @@ window.TOURING_DATA = {
         {
           "waktu": "12:00 - 13:00",
           "durasi": "Riding (1 jam)",
-          "aktivitas": "Riding ke Bukit Shoka",
-          "lokasi": "Bukit Shoka, Gunung Kidul",
-          "maps": "",
+          "aktivitas": "Riding ke Puncak Segoro",
+          "lokasi": "Puncak Segoro, via Singkil",
+          "maps": "https://maps.app.goo.gl/BAufyg8aN3QW5gK98?g_st=ac",
           "kategori": "Riding",
-          "jarak": 40,
-          "catatan": "Riding ke Bukit Shoka"
+          "jarak": 34,
+          "catatan": "Riding ke Puncak Segoro"
         },
         {
           "waktu": "13:00 - 15:00",
           "durasi": "Istirahat (2 jam)",
           "aktivitas": "Nikmatin pemandangan pantai dari tebing",
-          "lokasi": "Bukit Shoka, Gunung Kidul",
-          "maps": "https://maps.app.goo.gl/BMyLdF88MCUBLbhQ8",
+          "lokasi": "Puncak Segoro",
+          "maps": "https://maps.app.goo.gl/MZc8F9iwcbm5xhXC7?g_st=ac",
           "kategori": "Explore",
           "jarak": 0,
           "catatan": "Ngadem di Bukit dengan view Pantai"
