@@ -39,7 +39,7 @@ window.TOURING_DATA = {
     "kapasitasKamar": 1,
     "konsumsiBBM": 48,
     "hargaBBM": 15950,
-    "danaDarurat": 0.1
+    "danaDarurat": 0.5
   },
 
   // ===== [EDIT 3] RUNDOWN PERJALANAN PER HARI (TAMBAH/UBAH JADWAL DI SINI) =====
