@@ -30,8 +30,7 @@ window.TOURING_DATA = {
     "durasiLabel": "1 Day to Pwk",
     "motor": "Campuran",
     "startDate": "2026-12-06",
-    "rangkumanRute": [
-    ]
+    "rangkumanRute": []
   },
 
   // ===== [EDIT 2] PARAMETER SIMULASI BIAYA & BBM =====
@@ -53,7 +52,7 @@ window.TOURING_DATA = {
         {
           "waktu": "06:00 - 07:00",
           "durasi": "1 jam",
-          "aktivitas": "Kumpul, Briefing & Cek Motor",
+          "aktivitas": "Tikum 1",
           "lokasi": "Kantor Cipunagara",
           "maps": "https://maps.app.goo.gl/2SRFxMTu4tjjYEyL9",
           "kategori": "Briefing",
@@ -61,19 +60,39 @@ window.TOURING_DATA = {
           "catatan": "Cek tekanan ban, rem & jas hujan."
         },
         {
-          "waktu": "07:00 - 09:00",
-          "durasi": "Etape 1 (2 jam)",
-          "aktivitas": "Riding Cimahi -> Plered (Purwakarta)",
-          "lokasi": "Cimahi - Padalarang - Cikalongwetan - Plered, Purwakarta",
+          "waktu": "07:00 - 07:30",
+          "durasi": "30 menit",
+          "aktivitas": "Riding ke Tikum 2",
+          "lokasi": "Tikum 1 ke Tikum 2",
           "maps": "",
           "kategori": "Riding",
-          "jarak": 58,
-          "catatan": "Start tepat jam 06:00 agar udara masih segar dan jalur Padalarang–Cikalongwetan lancar; waspada kendaraan besar di jalur utama."
+          "jarak": 22,
+          "catatan": ""
+        },
+        {
+          "waktu": "07:30 - 07:15",
+          "durasi": "15 menit",
+          "aktivitas": "Tikum 2",
+          "lokasi": "Shell KBP",
+          "maps": "https://maps.app.goo.gl/jmJg5L6LJt5TRfWKA",
+          "kategori": "Briefing",
+          "jarak": 0,
+          "catatan": ""
+        },
+        {
+          "waktu": "07:15 - 09:00",
+          "durasi": "Etape 1 (1 jam 45 menit)",
+          "aktivitas": "Riding KBP -> Plered (Purwakarta)",
+          "lokasi": "Cikalongwetan - Plered, Purwakarta",
+          "maps": "",
+          "kategori": "Riding",
+          "jarak": 39,
+          "catatan": "Start tepat pagi agar udara masih segar dan jalur Padalarang–Cikalongwetan lancar; waspada kendaraan besar di jalur utama."
         },
         {
           "waktu": "09:00 - 10:30",
           "durasi": "Hajatan (1,5 jam)",
-          "aktivitas": "Istirahat & Sarapan Ringan Area Plered",
+          "aktivitas": "Tim Kondangan di Plered",
           "lokasi": "UPTD PENGEMBANGAN SENTRA KERAMIK (LITBANG)",
           "maps": "https://maps.app.goo.gl/7VcVfuL35FykuvL2A",
           "kategori": "Istirahat/Makan",
@@ -81,12 +100,21 @@ window.TOURING_DATA = {
           "catatan": "Sarapan ringan, rapikan pakaian acara & isi tenaga"
         },
         {
+          "waktu": "09:00 - 10:30",
+          "durasi": "Istirahat (1,5 jam)",
+          "aktivitas": "Tim Sate Maranggi di Plered",
+          "lokasi": "Sate Maranggi Saung Nyumput",
+          "maps": "https://maps.app.goo.gl/xwAo8NEbX3duX7SY7",
+          "kategori": "Istirahat/Makan",
+          "jarak": 0,
+          "catatan": "Makan Sate Maranggi Khas Purwakarta"
+        },
+        {
           "waktu": "10:30 - 11:30",
           "durasi": "Etape 2 (1 jam)",
           "aktivitas": "Riding Purwakarta - Sawit",
           "lokasi": "Plered - Sawacibitung - Paratag",
           "maps": "",
-          "koordinat": "",
           "kategori": "Riding",
           "jarak": 37,
           "catatan": "Riding ke Persawitan"
@@ -107,7 +135,6 @@ window.TOURING_DATA = {
           "aktivitas": "Riding ke Lembang",
           "lokasi": "Cicadas Subang - Ciater - Lembang",
           "maps": "",
-          "koordinat": "",
           "kategori": "Riding",
           "jarak": 21,
           "catatan": "Jalur berkelok asri via Wanayasa menuju Subang. Nikmati udara pegunungan & jaga jarak aman rombongan."
@@ -120,18 +147,8 @@ window.TOURING_DATA = {
           "maps": "https://maps.app.goo.gl/3VNcJCoR3bYTvj1b7",
           "kategori": "Istirahat",
           "jarak": 0,
-          "catatan": "Ngopi dulu, sholat, ngadem"
-        },
-        {
-          "waktu": "15:00 - 15:40",
-          "durasi": "Riding (40 mnt)",
-          "aktivitas": "Riding ke Cipu",
-          "lokasi": "Kantor Cipunagara",
-          "maps": "",
-          "kategori": "Riding",
-          "jarak": 19,
-          "catatan": "Menuju titik akhir."
-        },
+          "catatan": "Ngopi dulu, sholat, ngadem dan Farewell"
+        }
       ]
     }
   ],
@@ -151,7 +168,7 @@ window.TOURING_DATA = {
       "ikon": "coffee",
       "items": [
         {
-          "kode": "C.2",
+          "kode": "B.1",
           "uraian": "Ngopi, Air Mineral & Camilan Rest Stop (Cijengkol & Lembang)",
           "volume": 1,
           "satuan": "Hari",
@@ -159,6 +176,16 @@ window.TOURING_DATA = {
           "skema": "Per Rider",
           "status": "Bayar di Lokasi",
           "keterangan": "Rehidrasi & ngopi santai saat mampir di Lembang"
+        },
+        {
+          "kode": "B.2",
+          "uraian": "Makan di Sate Maranggi",
+          "volume": 1,
+          "satuan": "Paket",
+          "harga": 50000,
+          "skema": "Per Rider",
+          "status": "Bayar di Lokasi",
+          "keterangan": "Opsi yang mau makan di Sate Maranggi"
         }
       ]
     }

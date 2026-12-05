@@ -5,7 +5,7 @@
  * Cara edit (tanpa database, langsung untuk GitHub Pages):
  *   1. Ubah teks di dalam tanda kutip "..." atau angka tanpa titik/koma ribuan.
  *   2. JANGAN hapus tanda koma (,) di akhir baris atau tanda kurung { } [ ].
- *   3. Format waktu: "HH:MM - HH:MM" (contoh: "04:30 - 05:00").
+ *   3. Format waktu: "HH:MM - HH:MM" (contoh: "06:00 - 07:30").
  *   4. Kategori kegiatan yang didukung:
  *      "Briefing" | "Riding" | "Istirahat" | "Istirahat/Makan" | "Explore" | "Menginap"
  *   5. Skema biaya RAB yang didukung:
@@ -13,7 +13,7 @@
  *   6. Total jarak, estimasi liter BBM (jarak / konsumsiBBM), subtotal, dana
  *      darurat, biaya per rider, dan total rombongan DIHITUNG OTOMATIS oleh aplikasi!
  *   7. Jika ingin tanggal kalender asli muncul di halaman Rundown, isi
- *      startDate dengan format "YYYY-MM-DD" (contoh: "2026-12-20"). Kosongkan ""
+ *      startDate dengan format "YYYY-MM-DD" (contoh: "2026-12-06"). Kosongkan ""
  *      untuk menampilkan "Hari 1", "Hari 2", dst.
  *   8. Jika menambah titik "maps" baru, isi "foto": "URL_GAMBAR" untuk
  *      menampilkan thumbnail foto di halaman Detail, atau "koordinat": "lat, lng"
@@ -194,7 +194,7 @@ window.TOURING_DATA = {
           "kategori": "Menginap",
           "jarak": 0,
           "catatan": "Tidur dan Istirahat`."
-        },
+        }
       ]
     },
     {
@@ -336,21 +336,21 @@ window.TOURING_DATA = {
           "catatan": "Spot foto menarik"
         },
         {
-          "waktu": "12:00 - 13:00",
-          "durasi": "Riding (1 jam)",
-          "aktivitas": "Riding ke Puncak Segoro",
-          "lokasi": "Puncak Segoro, via Singkil",
-          "maps": "https://maps.app.goo.gl/BAufyg8aN3QW5gK98?g_st=ac",
+          "waktu": "12:00 - 13:30",
+          "durasi": "Riding (1,5 jam)",
+          "aktivitas": "Riding ke Bukit Shoka",
+          "lokasi": "Bukit Shoka",
+          "maps": "",
           "kategori": "Riding",
-          "jarak": 34,
+          "jarak": 40,
           "catatan": "Riding ke Puncak Segoro"
         },
         {
-          "waktu": "13:00 - 15:00",
-          "durasi": "Istirahat (2 jam)",
+          "waktu": "13:30 - 15:00",
+          "durasi": "Istirahat (1,5 jam)",
           "aktivitas": "Nikmatin pemandangan pantai dari tebing",
-          "lokasi": "Puncak Segoro",
-          "maps": "https://maps.app.goo.gl/MZc8F9iwcbm5xhXC7?g_st=ac",
+          "lokasi": "Bukit Shoka",
+          "maps": "https://maps.app.goo.gl/vcvmnvP6hW3u5fc57",
           "kategori": "Explore",
           "jarak": 0,
           "catatan": "Ngadem di Bukit dengan view Pantai"
@@ -366,8 +366,8 @@ window.TOURING_DATA = {
           "catatan": "Nonton orang-orang balapan"
         },
         {
-          "waktu": "15:20 - 17:40",
-          "durasi": "Explore (3 jam)",
+          "waktu": "15:20 - 16:40",
+          "durasi": "Explore (2 jam)",
           "aktivitas": "nonton Balap Motor Pinggir Pantai",
           "lokasi": "Ujung Landasan Pantai Depok",
           "maps": "https://maps.app.goo.gl/8DEFya6SUEBtZd767",
@@ -376,7 +376,27 @@ window.TOURING_DATA = {
           "catatan": "Nonton orang-orang balapan"
         },
         {
-          "waktu": "17:40 - 18:10",
+          "waktu": "16:40 - 17:10",
+          "durasi": "Riding (30 menit)",
+          "aktivitas": "Riding ke Gereja",
+          "lokasi": "Gereja Katolik Hati Kudus Tuhan Yesus, Ganjuran",
+          "maps": "",
+          "kategori": "Riding",
+          "jarak": 16,
+          "catatan": "Explore sejarah"
+        },
+        {
+          "waktu": "17:10 - 19:00",
+          "durasi": "Explore (2 jam)",
+          "aktivitas": "Explore Sejarah Katolik",
+          "lokasi": "Gereja Katolik Hati Kudus Tuhan Yesus, Ganjuran",
+          "maps": "https://maps.app.goo.gl/q2tuC563Ccvfawna6",
+          "kategori": "Explore",
+          "jarak": 0,
+          "catatan": "Explore sejarah"
+        },
+        {
+          "waktu": "19:00 - 19:30",
           "durasi": "Riding (30 menit)",
           "aktivitas": "ke Sate Klathak",
           "lokasi": "Sate Klathak Mak Adi",
@@ -386,7 +406,7 @@ window.TOURING_DATA = {
           "catatan": "ke Sate Klathak"
         },
         {
-          "waktu": "18:10 - 19:10",
+          "waktu": "19:30 - 20:30",
           "durasi": "Makan (1 jam)",
           "aktivitas": "ke Sate Klathak",
           "lokasi": "Sate Klathak Mak Adi",
@@ -396,7 +416,7 @@ window.TOURING_DATA = {
           "catatan": "ke Sate Klathak"
         },
         {
-          "waktu": "19:10 - 19:40",
+          "waktu": "20:30 - 21:00",
           "durasi": "Riding (30 menit)",
           "aktivitas": "Balik ke Penginapan",
           "lokasi": "Penginapan Gito Gati",
@@ -406,7 +426,7 @@ window.TOURING_DATA = {
           "catatan": "ke Penginapan"
         },
         {
-          "waktu": "19:40",
+          "waktu": "21:00",
           "durasi": "Malam 3",
           "aktivitas": "Istirahat",
           "lokasi": "Penginapan Gito Gati",
