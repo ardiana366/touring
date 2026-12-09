@@ -587,7 +587,7 @@ window.TOURING_DATA = {
           "uraian": "Penginapan: Omah Gito Gati",
           "volume": 3,
           "satuan": "Malam",
-          "harga": 685236,
+          "harga": 456824,
           "skema": "Share Kamar",
           "status": "Belum",
           "keterangan": "Area Jl. GitoGati; parkir motor aman & non-smoking"
