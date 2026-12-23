@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151916">
+  <meta name="description" content="MotoPack — Perencana packing touring motor interaktif berbasis visualisasi motor tampak atas. Offline-first PWA.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="MotoPack">
+  <title>MotoPack — Planner Packing Touring Motor</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/icon.svg">
+  <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/motorcycle.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header id="app-header" class="app-header" role="banner"></header>
+    <main id="app-main" class="app-main" role="main"></main>
+    <nav id="app-nav" class="bottom-nav" aria-label="Navigasi utama"></nav>
+  </div>
+
+  <!-- Overlays / Portals -->
+  <div id="sheet-root" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Local offline vendor libraries -->
+  <script src="./assets/vendor/lucide.min.js" defer></script>
+  <script src="./assets/vendor/sortable.min.js" defer></script>
+
+  <!-- ES Module entry point -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

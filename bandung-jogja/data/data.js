@@ -37,7 +37,7 @@ window.TOURING_DATA = {
 
   // ===== [EDIT 2] PARAMETER SIMULASI BIAYA & BBM =====
   "parameter": {
-    "jumlahRider": 2,
+    "jumlahRider": 3,
     "kapasitasKamar": 2,
     "konsumsiBBM": 48,
     "hargaBBM": 15950,
@@ -165,9 +165,8 @@ window.TOURING_DATA = {
           "waktu": "17:00 - 19:00",
           "durasi": "Istirahat 5 (2 jam)",
           "aktivitas": "Check-in Penginapan & Istirahat",
-          "lokasi": "Roemah Kita Boutique Hotel",
-          "maps": "https://maps.app.goo.gl/xLXXgdqnVMjLczAs7",
-          "foto": "",
+          "lokasi": "Omah Kawung Homestay",
+          "maps": "https://maps.app.goo.gl/xbJMbhjZQB6JETZ76",
           "koordinat": "-7.7193125, 110.3676072",
           "kategori": "Istirahat",
           "jarak": 0,
@@ -187,10 +186,8 @@ window.TOURING_DATA = {
           "waktu": "21:00",
           "durasi": "Malam 1",
           "aktivitas": "Istirahat",
-          "lokasi": "Roemah Kita Boutique Hotel",
-          "maps": "https://maps.app.goo.gl/xLXXgdqnVMjLczAs7",
-          "foto": "",
-          "koordinat": "-7.7193125, 110.3676072",
+          "lokasi": "Omah Kawung Homestay",
+          "maps": "https://maps.app.goo.gl/xbJMbhjZQB6JETZ76",
           "kategori": "Menginap",
           "jarak": 0,
           "catatan": "Tidur dan Istirahat`."
@@ -290,9 +287,8 @@ window.TOURING_DATA = {
           "waktu": "20:00",
           "durasi": "Malam 2",
           "aktivitas": "Istirahat",
-          "lokasi": "Roemah Kita Boutique Hotel",
-          "maps": "https://maps.app.goo.gl/xLXXgdqnVMjLczAs7",
-          "foto": "",
+          "lokasi": "Omah Kawung Homestay",
+          "maps": "https://maps.app.goo.gl/xbJMbhjZQB6JETZ76",
           "koordinat": "-7.7193125, 110.3676072",
           "kategori": "Menginap",
           "jarak": 13,
@@ -429,9 +425,8 @@ window.TOURING_DATA = {
           "waktu": "21:00",
           "durasi": "Malam 3",
           "aktivitas": "Istirahat",
-          "lokasi": "Roemah Kita Boutique Hotel",
-          "maps": "https://maps.app.goo.gl/xLXXgdqnVMjLczAs7",
-          "foto": "",
+          "lokasi": "Omah Kawung Homestay",
+          "maps": "https://maps.app.goo.gl/xbJMbhjZQB6JETZ76",
           "kategori": "Menginap",
           "jarak": 0,
           "catatan": "Lokasi strategis agar besok pagi langsung turun ke Jembatan Kretek 2 -> Wates -> Daendels."
@@ -447,9 +442,8 @@ window.TOURING_DATA = {
           "waktu": "06:20 - 07:00",
           "durasi": "Riding (40 mnt)",
           "aktivitas": "Check-out",
-          "lokasi": "Roemah Kita Boutique Hotel",
-          "maps": "https://maps.app.goo.gl/xLXXgdqnVMjLczAs7",
-          "foto": "",
+          "lokasi": "Omah Kawung Homestay",
+          "maps": "https://maps.app.goo.gl/xbJMbhjZQB6JETZ76",
           "kategori": "Riding",
           "jarak": 25,
           "catatan": "Start pagi ke tempat sarapan."
@@ -584,13 +578,13 @@ window.TOURING_DATA = {
       "items": [
         {
           "kode": "B.1",
-          "uraian": "Penginapan: Omah Gito Gati",
+          "uraian": "Penginapan: Omah Kawung Homestay",
           "volume": 3,
           "satuan": "Malam",
           "harga": 456824,
           "skema": "Share Kamar",
           "status": "Belum",
-          "keterangan": "Area Jl. GitoGati; parkir motor aman & non-smoking"
+          "keterangan": "Area Sinduharjo; parkir motor aman & non-smoking"
         }
       ]
     },

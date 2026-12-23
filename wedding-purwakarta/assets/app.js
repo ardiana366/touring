@@ -253,7 +253,8 @@
     } else if (v === 'rab') {
       state.view = 'rab';
     } else if (v === 'checklist') {
-      state.view = 'checklist';
+      location.replace('../motopack/index.html?from=wedding-purwakarta');
+      state.view = 'home';
     } else {
       state.view = 'home';
     }
@@ -303,7 +304,7 @@
       '<button class="pill-tab ' + (state.view === 'home' ? 'active' : '') + '" type="button" data-nav="#home">Ringkasan</button>' +
       '<button class="pill-tab ' + (state.view === 'rundown' ? 'active' : '') + '" type="button" data-nav="#rundown/' + state.hari + '">Rundown</button>' +
       '<button class="pill-tab ' + (state.view === 'rab' ? 'active' : '') + '" type="button" data-nav="#rab">RAB</button>' +
-      '<button class="pill-tab ' + (state.view === 'checklist' ? 'active' : '') + '" type="button" data-nav="#checklist">Checklist</button>' +
+      '<a class="pill-tab" href="../motopack/index.html?from=wedding-purwakarta">Checklist</a>' +
       '</nav>'
     );
   }
@@ -694,7 +695,7 @@
             tag: 'Checklist • ' + c.kategori,
             title: c.item,
             sub: c.catatan,
-            nav: '#checklist'
+            nav: '../motopack/index.html?from=wedding-purwakarta'
           });
         }
       });
@@ -807,7 +808,12 @@
     var sNav = e.target.closest('[data-search-nav]');
     if (sNav) {
       state.searchOpen = false;
-      go(sNav.getAttribute('data-search-nav'));
+      var targetNav = sNav.getAttribute('data-search-nav');
+      if (targetNav && targetNav.indexOf('#') !== 0) {
+        location.href = targetNav;
+      } else {
+        go(targetNav);
+      }
       return;
     }
 

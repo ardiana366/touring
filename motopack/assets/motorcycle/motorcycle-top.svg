@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" width="360" height="500">
+  <!-- Standalone Adventure Touring Motorcycle Top-View Technical Illustration -->
+  <rect width="360" height="500" fill="#151916"/>
+  <g stroke="#292F2A" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="500"/><line x1="120" y1="0" x2="120" y2="500"/>
+    <line x1="180" y1="0" x2="180" y2="500"/><line x1="240" y1="0" x2="240" y2="500"/>
+    <line x1="300" y1="0" x2="300" y2="500"/>
+    <line x1="0" y1="100" x2="360" y2="100"/><line x1="0" y1="200" x2="360" y2="200"/>
+    <line x1="0" y1="300" x2="360" y2="300"/><line x1="0" y1="400" x2="360" y2="400"/>
+  </g>
+  <g fill="#262D27" stroke="#6E7A70" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Front tire -->
+    <rect x="167" y="26" width="26" height="68" rx="12" fill="#1D221E" stroke="#8C978E"/>
+    <line x1="169" y1="42" x2="191" y2="42" stroke="#465148"/><line x1="169" y1="56" x2="191" y2="56" stroke="#465148"/>
+    <line x1="169" y1="70" x2="191" y2="70" stroke="#465148"/>
+    <!-- Rear tire -->
+    <rect x="162" y="422" width="36" height="58" rx="14" fill="#1D221E" stroke="#8C978E"/>
+    <!-- Exhaust muffler (right side) -->
+    <path d="M206 310 L216 312 L222 396 L210 398 L204 326 Z" fill="#303831" stroke="#6D786F"/>
+    <!-- Crash bars / engine guards -->
+    <path d="M148 164 L126 174 L126 202 L148 212" fill="none" stroke="#5E6A60" stroke-width="3.2"/>
+    <path d="M212 164 L234 174 L234 202 L212 212" fill="none" stroke="#5E6A60" stroke-width="3.2"/>
+    <!-- Rear pannier sub-frames -->
+    <rect x="122" y="298" width="20" height="72" rx="4" fill="none" stroke="#4B564D" stroke-width="2" stroke-dasharray="4 3"/>
+    <rect x="218" y="298" width="20" height="72" rx="4" fill="none" stroke="#4B564D" stroke-width="2" stroke-dasharray="4 3"/>
+    <!-- Front fender & fairing -->
+    <path d="M162 66 C162 52 198 52 198 66 L202 104 L158 104 Z" fill="#2F3831"/>
+    <path d="M150 96 C158 84 202 84 210 96 L214 134 L146 134 Z" fill="#2B332C"/>
+    <!-- Forks & triple clamp -->
+    <circle cx="160" cy="112" r="5" fill="#4B564D"/><circle cx="200" cy="112" r="5" fill="#4B564D"/>
+    <rect x="155" y="108" width="50" height="8" rx="4" fill="#3A433C"/>
+    <!-- Handlebar & grips -->
+    <path d="M74 128 C108 118 142 114 180 114 C218 114 252 118 286 128" fill="none" stroke="#9EA89F" stroke-width="6"/>
+    <rect x="64" y="121" width="26" height="10" rx="5" transform="rotate(-14 77 126)" fill="#181C19" stroke="#B9D889" stroke-width="1.2"/>
+    <rect x="270" y="121" width="26" height="10" rx="5" transform="rotate(14 283 126)" fill="#181C19" stroke="#B9D889" stroke-width="1.2"/>
+    <!-- Mirrors -->
+    <line x1="92" y1="118" x2="72" y2="96" stroke="#8C978E" stroke-width="2.5"/>
+    <ellipse cx="64" cy="90" rx="16" ry="7" transform="rotate(-22 64 90)" fill="#202622" stroke="#9CA69C"/>
+    <line x1="268" y1="118" x2="288" y2="96" stroke="#8C978E" stroke-width="2.5"/>
+    <ellipse cx="296" cy="90" rx="16" ry="7" transform="rotate(22 296 90)" fill="#202622" stroke="#9CA69C"/>
+    <!-- Main chassis & fuel tank -->
+    <path d="M148 134 C140 156 138 192 148 224 L212 224 C222 192 220 156 212 134 Z" fill="#323C34"/>
+    <path d="M158 146 C152 164 152 194 158 214 L202 214 C208 194 208 164 202 146 Z" fill="#29312B" stroke="#53664A"/>
+    <circle cx="180" cy="166" r="7" fill="#1F2520" stroke="#7E8A80"/>
+    <!-- Rider seat -->
+    <path d="M152 224 C146 246 146 274 150 296 L210 296 C214 274 214 246 208 224 Z" fill="#1D211E" stroke="#68736A"/>
+    <!-- Passenger seat & grab rails -->
+    <path d="M150 296 L210 296 L206 362 C204 374 156 374 154 362 Z" fill="#232824" stroke="#68736A"/>
+    <path d="M144 306 L140 364 M216 306 L220 364" fill="none" stroke="#8C978E" stroke-width="3"/>
+    <!-- Rear rack -->
+    <path d="M146 374 L214 374 L210 434 L150 434 Z" fill="#202622" stroke="#7D887F" stroke-width="2"/>
+    <line x1="150" y1="394" x2="210" y2="394" stroke="#5B665D" stroke-width="2"/>
+    <line x1="151" y1="414" x2="209" y2="414" stroke="#5B665D" stroke-width="2"/>
+    <!-- Tail light -->
+    <rect x="164" y="438" width="32" height="6" rx="3" fill="#D56860" stroke="none"/>
+  </g>
+</svg>

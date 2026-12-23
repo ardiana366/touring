@@ -1,0 +1,330 @@
+/* ==========================================================================
+   MotoPack — Interactive Top-View Motorcycle SVG Styles
+   ========================================================================== */
+
+.moto-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-3);
+  position: relative;
+  overflow: hidden;
+}
+
+.moto-stage-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.moto-orientation {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+}
+
+.moto-svg-wrap {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  aspect-ratio: 360 / 500;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+.moto-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Interactive slot elements */
+.svg-slot-group,
+.svg-luggage-group {
+  cursor: pointer;
+  outline: none;
+}
+
+.svg-slot-group:focus-visible .slot-outline,
+.svg-luggage-group:focus-visible .luggage-hit-ring {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+
+.slot-outline {
+  fill: var(--bg-card);
+  fill-opacity: 0.48;
+  stroke: var(--neutral);
+  stroke-width: 1.8;
+  stroke-dasharray: 5 4;
+  transition: stroke var(--dur-fast), fill-opacity var(--dur-fast);
+}
+
+.svg-slot-group:hover .slot-outline,
+.svg-slot-group:active .slot-outline {
+  stroke: var(--accent);
+  fill-opacity: 0.72;
+}
+
+.slot-plus {
+  stroke: var(--text-secondary);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  transition: stroke var(--dur-fast);
+}
+
+.svg-slot-group:hover .slot-plus,
+.svg-slot-group:active .slot-plus {
+  stroke: var(--accent);
+}
+
+.slot-caption {
+  fill: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 9px;
+  font-weight: 700;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+/* Installed luggage status tinting */
+.luggage-body {
+  stroke-width: 2.2;
+  transition: fill var(--dur-base), stroke var(--dur-base);
+}
+
+.status-idle .luggage-body {
+  fill: #3A423C;
+  stroke: #7F8A81;
+}
+
+.status-unpacked .luggage-body {
+  fill: #4B2E2B;
+  stroke: var(--danger);
+}
+
+.status-partial .luggage-body {
+  fill: #4A3E24;
+  stroke: var(--warning);
+}
+
+.status-packed .luggage-body {
+  fill: #2B4535;
+  stroke: var(--success);
+}
+
+[data-theme="light"] .status-idle .luggage-body {
+  fill: #DCE2D8;
+  stroke: #6D776F;
+}
+
+[data-theme="light"] .status-unpacked .luggage-body {
+  fill: #F3D9D7;
+  stroke: var(--danger);
+}
+
+[data-theme="light"] .status-partial .luggage-body {
+  fill: #F4E6CB;
+  stroke: var(--warning);
+}
+
+[data-theme="light"] .status-packed .luggage-body {
+  fill: #D5EADB;
+  stroke: var(--success);
+}
+
+.luggage-detail {
+  fill: none;
+  stroke: var(--text-primary);
+  stroke-opacity: 0.42;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.luggage-label-bg {
+  fill: var(--bg-main);
+  fill-opacity: 0.88;
+  stroke: var(--border);
+  stroke-width: 1;
+}
+
+.luggage-label-text {
+  fill: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 9px;
+  font-weight: 800;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+
+.luggage-count-pill {
+  stroke-width: 1.2;
+}
+
+.luggage-count-pill.status-idle { fill: var(--bg-card); stroke: var(--neutral); }
+.luggage-count-pill.status-unpacked { fill: var(--danger); stroke: #FFFFFF; stroke-opacity: 0.25; }
+.luggage-count-pill.status-partial { fill: var(--warning); stroke: #151916; stroke-opacity: 0.25; }
+.luggage-count-pill.status-packed { fill: var(--success); stroke: #FFFFFF; stroke-opacity: 0.25; }
+
+.luggage-count-text {
+  font-family: var(--font-sans);
+  font-size: 9.5px;
+  font-weight: 800;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+  fill: #F7FAF3;
+}
+
+.luggage-count-text.status-partial {
+  fill: #151916;
+}
+
+.luggage-count-text.status-idle {
+  fill: var(--text-primary);
+}
+
+.selected-ring {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 3;
+  stroke-dasharray: 6 3;
+  pointer-events: none;
+  animation: dashSpin 18s linear infinite;
+}
+
+@keyframes dashSpin {
+  to { stroke-dashoffset: -120; }
+}
+
+/* Status Legend */
+.moto-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.legend-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.legend-dot.empty { background: transparent; border: 1.5px dashed var(--neutral); }
+.legend-dot.idle { background: var(--neutral); }
+.legend-dot.unpacked { background: var(--danger); }
+.legend-dot.partial { background: var(--warning); }
+.legend-dot.packed { background: var(--success); }
+
+/* Rear-seat Stack Visualization inside Bag Sheet */
+.stack-visual-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.stack-diagram-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.stack-side-svg {
+  width: 112px;
+  height: 82px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background: var(--bg-main);
+  border: 1px solid var(--border-subtle);
+}
+
+.stack-layer-list {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 6px;
+}
+
+.layer-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  transition: border-color var(--dur-fast), background-color var(--dur-fast);
+}
+
+.layer-card.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.layer-card-select {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+}
+
+.layer-badge {
+  min-width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  font-size: 0.7rem;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.layer-card-controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.rider-hint-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  padding: 0 8px;
+  margin-top: 2px;
+}
